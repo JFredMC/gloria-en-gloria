@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cristo en mí: mi esperanza de gloria · De gloria en gloria</title>
+<meta name="description" content="Enseñanza del tema 4 de la revista De gloria en gloria (Mes del Joven 2026): texto base, idea central, bosquejo, mapa, preguntas y pasos para la semana.">
+<meta name="theme-color" content="#0A1128">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Sora;font-weight:100 800;font-display:swap;src:url(fonts/sora.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format('woff2')}
+:root{--bg0:#060B1C;--bg1:#0B1533;--card:#111C40;--card2:#16254F;--gold:#E8B84B;--gold2:#F7D98F;--ink:#F7F3E8;--mut:#BCC6DC;--line:#2E3D70}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:radial-gradient(120% 60% at 90% 0%,#1E3068 0%,transparent 55%),linear-gradient(180deg,var(--bg1),var(--bg0) 60%);min-height:100vh;color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;padding:0 0 env(safe-area-inset-bottom)}
+main{max-width:720px;margin:0 auto;padding:28px 18px 56px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.2}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(30px,8vw,46px);font-weight:700;margin:10px 0 8px;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:16px}
+section{margin-top:34px}
+h2{font-size:22px;font-weight:700;color:var(--gold2);margin-bottom:12px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:18px}
+.verse{font-size:18px;line-height:1.65}
+.verse sup{color:var(--gold);font-weight:700;font-size:.7em;margin-right:2px}
+.ref{display:block;margin-top:10px;color:var(--gold);font-weight:700;font-size:15px}
+.idea{background:linear-gradient(180deg,#FBE3A0,#E8B84B);color:#120D02;border:0}
+.idea h2{color:#5A3A00;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.idea p{font:600 21px/1.4 Sora,Inter,sans-serif}
+ol.out{list-style:none;counter-reset:o}
+ol.out>li{counter-increment:o;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid var(--line)}
+ol.out>li:last-child{border:0}
+ol.out>li::before{content:counter(o,upper-roman);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:700 13px Sora,sans-serif}
+ol.out>li.intro{counter-increment:none}ol.out>li.intro::before{content:"•"}
+ol.out .sp{color:var(--mut);font-size:15px}
+ol.out b{display:block;font-family:Sora,sans-serif;font-size:17px}
+ol.out span{color:var(--mut);font-size:15px}
+ol.out ul{margin:6px 0 0 18px;color:var(--mut);font-size:15px}
+.frases p{font:600 19px/1.4 Sora,Inter,sans-serif;padding:14px 0;border-bottom:1px solid var(--line)}
+.frases p:last-child{border:0}
+.frases em{color:var(--gold2);font-style:normal}
+iframe{width:100%;border:0;border-radius:16px;background:transparent;min-height:520px;display:block}
+.fs{display:inline-block;margin-top:10px;color:var(--gold);font-weight:700;font-size:15px}
+.q{list-style:none;counter-reset:q}
+.q li{counter-increment:q;padding:12px 0 12px 38px;position:relative;border-bottom:1px solid var(--line)}
+.q li:last-child{border:0}
+.q li::before{content:counter(q);position:absolute;left:0;top:12px;color:var(--gold);font:700 18px Sora,sans-serif}
+.pasos{list-style:none}
+.pasos li{border-bottom:1px solid var(--line)}
+.pasos li:last-child{border:0}
+.pasos label{display:flex;gap:14px;align-items:flex-start;padding:14px 0;cursor:pointer}
+.pasos input{appearance:none;-webkit-appearance:none;flex:0 0 26px;height:26px;border:2px solid var(--gold);border-radius:8px;margin-top:2px;display:grid;place-items:center}
+.pasos input:checked{background:var(--gold)}
+.pasos input:checked::after{content:"✓";color:#120D02;font-weight:800;font-size:17px;line-height:1}
+.pasos input:checked+span{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--gold)}
+.hint{font-size:14px;color:var(--mut);margin-top:10px}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details .verse{padding:0 16px 16px;font-size:17px}
+footer{margin-top:44px;text-align:center;color:var(--mut);font-size:13px;line-height:1.5}
+footer b{color:var(--gold2)}
+#off{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);background:var(--card2);border:1px solid var(--gold);color:var(--ink);padding:8px 14px;border-radius:999px;font-size:13px;display:none;z-index:9}
+a{color:var(--gold2)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media (min-width:760px){body{font-size:18px}main{padding-top:48px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="kicker">Mes del Joven 2026 · De gloria en gloria · Tema 4</p>
+  <h1>Cristo en mí: mi esperanza de gloria</h1>
+  <p class="sub">Esperanza de gloria · Conquistadores Pentecostales</p>
+</header>
+
+<section aria-labelledby="t-base">
+  <h2 id="t-base">Texto base</h2>
+  <div class="card verse">
+    <p><sup>26</sup>el misterio que había estado oculto desde los siglos y edades, pero que ahora ha sido manifestado a sus santos, <sup>27</sup>a quienes Dios quiso dar a conocer las riquezas de la gloria de este misterio entre los gentiles; que es <strong>Cristo en vosotros, la esperanza de gloria</strong>,</p>
+    <span class="ref">Colosenses 1:26-27 · RVR1960</span>
+  </div>
+</section>
+
+<section aria-labelledby="t-idea">
+  <div class="card idea">
+    <h2 id="t-idea">Idea central</h2>
+    <p>Cristo en mí no es un accesorio que cargo, sino la identidad que me sostiene: la esperanza cierta de que Dios me transforma de gloria en gloria hasta el día en que Él se manifieste.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-bos">
+  <h2 id="t-bos">Bosquejo</h2>
+  <ol class="out">
+    <li class="intro"><b>Introducción: esperanzas prestadas</b><span>Ilusión sin fundamento o esperanza con fundamento. Hebreos 6:18-19 · Colosenses 1:26-27</span></li>
+    <li><b>El fundamento: de accesorio a identidad</b><span>Filipenses 1:21 · Efesios 3:17 · Romanos 5:1-5 · Mateo 11:28</span>
+      <ul><li>Un accesorio visita. Una identidad habita.</li><li>Cristo no es un plugin: es el núcleo.</li></ul></li>
+    <li><b>Tres resultados cuando Cristo es tu identidad</b><div class="sp">
+      <ul><li><b style="display:inline;font-size:inherit">1.</b> Transformación de gloria en gloria · 2 Corintios 3:18</li><li><b style="display:inline;font-size:inherit">2.</b> Vivimos según el Espíritu · Romanos 8:9-11</li><li><b style="display:inline;font-size:inherit">3.</b> Conocemos la gloria de Dios · 2 Corintios 4:6</li></ul></div></li>
+    <li><b>El interés final de Dios: la mente de Cristo</b><span>Gálatas 4:19 · Efesios 3:14-19 · 1 Corintios 2:16 · Tito 2:13</span></li>
+    <li class="intro"><b>Recapitulación, llamado y oración</b><span>¿Cristo es tu decoración… o tu identidad?</span></li>
+  </ol>
+</section>
+
+<section aria-labelledby="t-mapa">
+  <h2 id="t-mapa">Mapa: de gloria en gloria</h2>
+  <iframe id="mapa" src="mapa.html?embed=1" title="Mapa visual «De gloria en gloria»: de Cristo en mí a la manifestación gloriosa" loading="lazy" height="900"></iframe>
+  <a class="fs" href="mapa.html">Abrir el mapa en pantalla completa →</a>
+</section>
+
+<section class="frases" aria-labelledby="t-fr">
+  <h2 id="t-fr">Para llevarte</h2>
+  <p>Un accesorio visita. <em>Una identidad habita.</em></p>
+  <p>Un accesorio lo cargas tú. <em>Una identidad te carga a ti.</em></p>
+  <p>No te transformas intentando ser como Jesús; <em>te transformas contemplando a Jesús.</em></p>
+</section>
+
+<section aria-labelledby="t-pre">
+  <h2 id="t-pre">Preguntas de reflexión</h2>
+  <ol class="q">
+    <li>¿En qué has puesto tu esperanza últimamente: las redes, el éxito, una persona? ¿Qué pasó cuando falló?</li>
+    <li>Si Cristo saliera de tu semana, ¿qué cambiaría de verdad? ¿En qué áreas ha sido un accesorio?</li>
+    <li>¿Dónde sigues cambiando «a puro esfuerzo» en vez de contemplar a Jesús? (2 Corintios 3:18)</li>
+    <li>¿Qué velo (filtro, doble vida, opinión de otros) necesita caer en tu vida?</li>
+    <li>¿Conoces a Cristo, o solo has visto lo que hace? ¿Qué te falta para conocerlo?</li>
+    <li>¿En qué decisión de esta semana vas a pensar como Cristo: ver, decidir, amar?</li>
+  </ol>
+</section>
+
+<section aria-labelledby="t-pas">
+  <h2 id="t-pas">Pasos para esta semana</h2>
+  <ul class="pasos card" id="pasos">
+    <li><label><input type="checkbox" data-k="1"><span>Antes de tocar el celular en la mañana, toca a Cristo: cinco minutos de oración y Palabra (Mateo 6:6).</span></label></li>
+    <li><label><input type="checkbox" data-k="2"><span>Escribe tres áreas donde Cristo ha sido accesorio y entrégaselas en oración.</span></label></li>
+    <li><label><input type="checkbox" data-k="3"><span>Un día sin redes: ¿de quién busco la aprobación?</span></label></li>
+    <li><label><input type="checkbox" data-k="4"><span>Memoriza Colosenses 1:27 y 2 Corintios 3:18.</span></label></li>
+    <li><label><input type="checkbox" data-k="5"><span>Lee un capítulo de Juan cada día, mirando a Jesús.</span></label></li>
+  </ul>
+  <p class="hint">Lo que marques se guarda solo en este celular. No se envía a ningún lado.</p>
+</section>
+
+<section aria-labelledby="t-ver">
+  <h2 id="t-ver">Versículos clave (RVR1960)</h2>
+  <details><summary>Romanos 5:1-5</summary><p class="verse"><sup>1</sup>Justificados, pues, por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo; <sup>2</sup>por quien también tenemos entrada por la fe a esta gracia en la cual estamos firmes, y nos gloriamos en la esperanza de la gloria de Dios. <sup>3</sup>Y no solo esto, sino que también nos gloriamos en las tribulaciones, sabiendo que la tribulación produce paciencia; <sup>4</sup>y la paciencia, prueba; y la prueba, esperanza; <sup>5</sup>y la esperanza no avergüenza; porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo que nos fue dado.</p></details>
+  <details><summary>2 Corintios 3:18</summary><p class="verse"><sup>18</sup>Por tanto, nosotros todos, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor.</p></details>
+  <details><summary>Romanos 8:9-11</summary><p class="verse"><sup>9</sup>Mas vosotros no vivís según la carne, sino según el Espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, no es de él. <sup>10</sup>Pero si Cristo está en vosotros, el cuerpo en verdad está muerto a causa del pecado, mas el espíritu vive a causa de la justicia. <sup>11</sup>Y si el Espíritu de aquel que levantó de los muertos a Jesús mora en vosotros, el que levantó de los muertos a Cristo Jesús vivificará también vuestros cuerpos mortales por su Espíritu que mora en vosotros.</p></details>
+  <details><summary>2 Corintios 4:6</summary><p class="verse"><sup>6</sup>Porque Dios, que mandó que de las tinieblas resplandeciese la luz, es el que resplandeció en nuestros corazones, para iluminación del conocimiento de la gloria de Dios en la faz de Jesucristo.</p></details>
+  <details><summary>1 Corintios 2:16</summary><p class="verse"><sup>16</sup>Porque ¿quién conoció la mente del Señor? ¿Quién le instruirá? Mas nosotros tenemos la mente de Cristo.</p></details>
+  <details><summary>Tito 2:13</summary><p class="verse"><sup>13</sup>aguardando la esperanza bienaventurada y la manifestación gloriosa de nuestro gran Dios y Salvador Jesucristo,</p></details>
+</section>
+
+<footer>
+  <p><b>Conquistadores Pentecostales</b> · IPUC Santa Fe la Playa</p>
+  <p>Revista «De gloria en gloria», Mes del Joven 2026 · Tema 4: pastor Enrique Pájaro Torreglosa.</p>
+  <p>Textos bíblicos: Reina-Valera 1960® © Sociedades Bíblicas en América Latina, 1960.</p>
+</footer>
+</main>
+<div id="off" role="status">Disponible sin conexión</div>
+<script>
+(function(){
+ var f=document.getElementById('mapa');
+ window.addEventListener('message',function(e){ if(e.data&&e.data.type==='mapa-h'&&f&&e.source===f.contentWindow){ f.style.height=Math.max(380,e.data.h)+'px'; } });
+ var KEY='gg-tema4-pasos',st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}
+ document.querySelectorAll('#pasos input').forEach(function(i){ i.checked=!!st[i.dataset.k]; i.addEventListener('change',function(){ st[i.dataset.k]=i.checked; try{localStorage.setItem(KEY,JSON.stringify(st))}catch(_){} }); });
+ if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').then(function(){ if(navigator.serviceWorker.controller){var o=document.getElementById('off');o.style.display='block';setTimeout(function(){o.style.display='none'},2500);} }).catch(function(){}); }
+})();
+</script>
+</body>
+</html>
